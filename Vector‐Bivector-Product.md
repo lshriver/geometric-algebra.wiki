@@ -9,4 +9,4 @@ $$\vec{a}\vec{B} = \vec{a} \cdot \vec{B} + \vec{a} \wedge \vec{B}$$
 ---
 
 - If $\vec{a}\parallel\vec{B}$, then $\vec{a}\vec{b}=-\vec{b}\vec{a}=\vec{a}\cdot\vec{B}$
-- If $\vec{a}\perp\vec{b}$, then $\vec{a}\vec{B2}=\vec{B}\vec{a}=\vec{a}\wedge\vec{B}$
+- If $\vec{a}\perp\vec{b}$, then $\vec{a}\vec{B}=\vec{B}\vec{a}=\vec{a}\wedge\vec{B}$
