@@ -18,14 +18,6 @@ where,
 
 - $\vec{a}\wedge\vec{b}=\frac12\big( \vec{a}\vec{b}-\vec{b}\vec{a}\big)=-\vec{b}\wedge\vec{a}$ denotes the **wedge product**
 
----
-
-# Vector-Vector Product
-$$\vec{a}\vec{b} = \vec{a} \cdot \vec{b} + \vec{a} \wedge \vec{b}$$
-
-- $\vec{a} \cdot \vec{b} = \frac12 \big( \vec{a}\vec{b} + \vec{b}\vec{a} \big) = \langle \vec{a}\vec{b} \rangle_0$
-
-- $\vec{a} \wedge \vec{b} = \frac12 \big( \vec{a}\vec{b} - \vec{b}\vec{a} \big) = \langle \vec{a}\vec{b} \rangle_2$
 
 # Vector-Bivector Product
 $$\vec{a}\vec{B} = \vec{a} \cdot \vec{B} + \vec{a} \wedge \vec{B}$$
